@@ -1,4 +1,8 @@
 .venv/
+__pycache__/
 credentials.json
 token.json
-__pycache__/
+pubsub_token.json
+email_results.db*
+email_results.txt
+email_check_run.log
